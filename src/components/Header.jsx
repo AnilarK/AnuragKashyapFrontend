@@ -1,5 +1,5 @@
 import { NavLink } from 'react-router-dom';
-import { HeartPulse, Menu, X } from 'lucide-react';
+import { Eye, Menu, X } from 'lucide-react';
 import { useState } from 'react';
 import './Header.css';
 
@@ -12,8 +12,8 @@ const Header = () => {
     <header className="header">
       <div className="header-container">
         <NavLink to="/" className="logo">
-          <HeartPulse size={32} className="logo-icon" />
-          <span className="logo-text">Dr. Sarah Jenkins</span>
+          <Eye size={32} className="logo-icon" />
+          <span className="logo-text">Dr. Anurag Kashyap</span>
         </NavLink>
 
         <nav className={`nav-menu ${isMenuOpen ? 'active' : ''}`}>

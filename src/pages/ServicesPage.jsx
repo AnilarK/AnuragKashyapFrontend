@@ -22,14 +22,14 @@ const ServicesPage = () => {
       <div className="page-header bg-blue">
         <div className="container">
           <h1>Our Specialties</h1>
-          <p className="lead">Comprehensive cardiovascular care for your heart health</p>
+          <p className="lead">Comprehensive eye care for your vision health</p>
         </div>
       </div>
       
       <div className="container py-4">
         <div className="text-center mb-5" style={{maxWidth: '800px', margin: '0 auto'}}>
           <p className="lead text-light">
-            Dr. Jenkins and her team use the latest technology and evidence-based medicine to diagnose, treat, and manage a wide variety of heart conditions. 
+            Dr. Kashyap and his team use the latest technology and evidence-based care to diagnose, treat, and manage a wide range of eye conditions.
           </p>
         </div>
         
@@ -37,7 +37,7 @@ const ServicesPage = () => {
 
         <div className="text-center mt-5 p-5 bg-light rounded" style={{backgroundColor: '#f8fafc', borderRadius: '1rem', marginTop: '4rem'}}>
           <h3 style={{fontSize: '1.75rem', marginBottom: '1rem', color: 'var(--text-main)'}}>Need a Consultation?</h3>
-          <p className="text-light mb-4 text-lg">Schedule an appointment with Dr. Jenkins to discuss your heart health.</p>
+          <p className="text-light mb-4 text-lg">Schedule an appointment with Dr. Kashyap to discuss your vision needs.</p>
           <Link to="/contact" className="btn btn-primary" style={{marginTop:"1rem"}}>Book Appointment <ArrowRight size={18} /></Link>
         </div>
       </div>

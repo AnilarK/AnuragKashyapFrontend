@@ -46,7 +46,7 @@ const ContactPage = () => {
               </div>
               <div>
                 <h4 style={{marginBottom:'0.25rem', fontSize: '1.1rem'}}>Email Address</h4>
-                <p className="text-light" style={{margin:0, lineHeight: 1.5}}>contact@drjenkins.mock</p>
+                <p className="text-light" style={{margin:0, lineHeight: 1.5}}>contact@dranuragkashyap.mock</p>
               </div>
             </div>
 

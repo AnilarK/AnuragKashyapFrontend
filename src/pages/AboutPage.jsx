@@ -43,13 +43,22 @@ const AboutPage = () => {
             <img src={doctor.image} alt={doctor.name} className="profile-img shadow-lg" />
           </div>
           <div className="about-content">
-            <h2>Bio & Philosophy</h2>
-            <p className="bio-text">{doctor.bio}</p>
+            <h2>Professional Journey</h2>
+            <p className="bio-text">
+              Dr. Anurag Kashyap is a distinguished Consultant Ophthalmic Surgeon with a remarkable academic and professional
+              background. Having earned his MS in Ophthalmology with a Gold Medal from the prestigious RIO BHU, he has
+              consistently demonstrated excellence in both clinical practice and surgical expertise.
+            </p>
+            <p className="bio-text">
+              His fellowship at Sankara Eye Foundation has equipped him with advanced skills in complex surgical procedures,
+              while his FAICO (Phaco) recognition in 2024 highlights his expertise in modern cataract surgery techniques.
+            </p>
             <h3 className="mt-4 mb-2">Education & Credentials</h3>
             <ul className="credentials-list">
-              <li>M.D. from Johns Hopkins University School of Medicine</li>
-              <li>Residency at Massachusetts General Hospital</li>
-              <li>Board Certified by the American Board of Internal Medicine</li>
+              <li>MS (Ophthalmology) Gold Medalist – RIO BHU</li>
+              <li>Fellowship – Sankara Eye Foundation</li>
+              <li>FAICO (Phaco), 2024</li>
+              <li>FIOL</li>
             </ul>
           </div>
         </div>
